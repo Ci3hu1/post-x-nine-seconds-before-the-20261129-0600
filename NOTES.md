@@ -85,3 +85,15 @@
 3. Submit only on his Setuju; save claim to
    ~/.config/makefun/post-x-nine-seconds-before-the-20261129-0600-submission.json (0600).
 4. Honest expectation (PLAN.md): score = @ci3hu1 organic reach; realistically $0–$1.
+
+## Submit — v1 — 29 Nov 2026 ~14:04 WIB — SUBMITTED (stage checked)
+
+- Joni approved "Setuju post-x v1" 29 Nov ~14:02 WIB for entry commit 819d3cf.
+- Quota pre-check (live): entries_made 0, can_submit true, hard limit 40 left, day cap 6 left, entry fee null, acceptingSubmissions true, status open.
+- Re-bundle (parent, after kit-check run ended): usage file updated with agent 36a4ed16's row (muse.db SELECT; 2 rows total, builder + kit-check agent); bundle rebuilt with the same flags/sessions/prompt file — 421,163 B, sha256 33f82c2986f2d9b071674887158ff666b216cf1d5225655e1c618894c1682497. Kit check re-run on the new bundle: **ok=true, failed=[]** (play code read from POST.json: makefun-lunar-sardine-carpet, n=0 of 4).
+- Submit: kit CLI (fresh kit, build kit.63) submit --competition post-x-nine-seconds-before-the-20261129-0600 --repo-url https://github.com/Ci3hu1/post-x-nine-seconds-before-the-20261129-0600 --commit 819d3cf7bfe1f31e80be627598aab2da763ef1b3 --bundle <above> --keypair ~/workspace/tools/makefun/makefun-keypair.json --json. The fresh-kit "fetch failed (The client is destroyed)" gotcha did NOT reproduce — submitted cleanly first try, no fallback needed.
+- Result: submission **01a2261e-bdfe-73a3-b9d9-aa46fea831f2**, auto-title "Neutral Relay", round 1. CLI wait: "passed its checks (stage checked)".
+- Stage check (API, ~14:05 WIB): status "preparing", scores [] (no live score yet — metric board; dev board refreshes ≤15 min; final house read after deadline). Payout wallet h7aEYozd3ouRt11uqdJC8cQ42hHRckuFotiEvuJbuhE.
+- Claim code saved ONLY to ~/.config/makefun/post-x-nine-seconds-before-the-20261129-0600-submission.json (0600); not written here or anywhere else.
+- source_withheld in the record reads false; the kit CLI has no --source-withheld flag (withholding is the platform default for non-owners via --repo-url) — same as NI28 v1 / Vibration v1 / Physics v1.
+- Post must stay up + account public until results (15 Dec 2026). Entries close 1 Dec 2026 13:00 WIB.
