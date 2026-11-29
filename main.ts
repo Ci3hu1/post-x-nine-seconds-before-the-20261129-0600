@@ -20,6 +20,14 @@ if (
   throw new Error("POST.json must be a JSON object with a non-empty url string");
 }
 
+// The gate only accepts an X post address: https://x.com/<handle>/status/<digits>
+// (twitter.com, www./mobile. prefixes and /i/web/status/<id> are read the same
+// way by the house). Refuse anything else here so a bad POST.json fails loudly
+// in the local run instead of silently copying through.
+if (!/^https:\/\/(www\.|mobile\.)?(x\.com|twitter\.com)\/[^/]+\/status\/[0-9]+$/.test(parsed.url)) {
+  throw new Error("POST.json url must be an X post address: https://x.com/<handle>/status/<id>");
+}
+
 mkdirSync(outDir, { recursive: true });
 copyFileSync(src, join(outDir, "POST.json"));
 console.log("copied POST.json to " + join(outDir, "POST.json"));
